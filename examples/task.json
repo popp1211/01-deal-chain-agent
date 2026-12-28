@@ -1,0 +1,22 @@
+{
+  "project": "京西文化旅游-剧集排播与收入确认",
+  "drama_title": "示例剧集A",
+  "platform": "视频平台甲",
+  "contract_amount_cny": 30000000,
+  "revenue_rule": "按平台上线并取得结算单时点一次性确认",
+  "installments": [
+    {
+      "stage": "上线",
+      "ratio": 0.6
+    },
+    {
+      "stage": "结算完成",
+      "ratio": 0.4
+    }
+  ],
+  "deadline": "2026-12-31",
+  "constraints": [
+    "需先完成审片",
+    "结算单须双方盖章"
+  ]
+}
